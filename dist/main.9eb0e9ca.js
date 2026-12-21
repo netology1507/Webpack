@@ -1,0 +1,1 @@
+(()=>{var r={393(){console.log("app worked")}},e={};function o(t){var n=e[t];if(n!==void 0)return n.exports;var s=e[t]={exports:{}};return r[t](s,s.exports,o),s.exports}(()=>{"use strict";o(393)})()})();
